@@ -1,0 +1,7 @@
+# FOLDERS
+.settings/
+bin/
+# FILES
+.classpath
+.project
+
